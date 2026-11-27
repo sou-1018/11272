@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <title>莊佩榆的作業二</title>
+    <link rel="icon" type="image/png" sizes="32x32" href="img/name.png">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/6/w3.css">
+    <link rel="stylesheet" href="ex9.css">
+  </head>
+  <body class="w3-content" style="max-width:1500px">
+
+    <!-- Navbar (Sits on top) -->
+    <div class="w3-flex w3-top w3-wide w3-padding w3-card" style="background-color: #A8A4B3;">
+      <a href="#home" class="w3-button">
+        AL&GA
+      </a>
+      <nav class="w3-flex w3-hide-small" style="margin-left:auto">
+        <a href="#home" class="w3-button">Home</a>
+        <a href="#about" class="w3-button">About</a>
+		<a href="#photo" class="w3-button">Photo</a>
+        <a href="#music" class="w3-button">Music</a>
+      </nav>
+    </div>
+
+    <!-- Header -->
+    <header id="home" class="w3-display-container">
+      <img src="img/1.png" alt="Architecture" style="width:100%">
+      <div class="w3-display-middle">
+        <h1 class="w3-text-white w3-wide">
+          
+          <span class="w3-hide-small w3-text-light-grey">設計牲被設計日常</span>
+        </h1>
+      </div>
+    </header>
+
+
+
+<!-- About -->
+<section id="about" class="w3-container w3-padding-32">
+  <h2 class="w3-border-bottom w3-border-light-grey w3-padding-16">About</h2>
+
+  <!-- 外層加上 display: flex 讓裡面的兩個區塊左右並排 -->
+  <div style="display: flex; gap: 32px; align-items: flex-start;">
+    
+    <!-- 左邊區塊：放圖片 (設定寬度佔 30%) -->
+    <div style="width: 30%; flex-shrink: 0;">
+      <img src="img/unnamed.jpg" alt="John" style="width: 100%; display: block;">
+    </div>
+
+    <!-- 右邊區塊：放所有文字與按鈕 (flex: 1 代表佔滿剩下的 70% 寬度) -->
+    <div style="flex: 1;">
+      <h3 style="margin-top: 0;">4B252001 莊佩榆</h3>
+      <p class="w3-opacity">產設四甲</p>
+      <p>正在趕畢業製作的現役苦逼設計生</p>
+
+	興趣是喜歡奇怪可愛的小東西和把錢塞給你及三急</p>
+
+	每天都為了設計而苦惱發瘋</p>
+
+	神奇事蹟是到日本當兩個月超級社牛打工仔但日文水平沒有任何進步(((o(*ﾟ▽ﾟ*)o)))</p>
+
+	夢想有朝一日能夠看まふまふ的現場live</p>
+	
+	以及靈感多多順利畢業</p>
+      <p><button class="w3-button w3-light-grey w3-block">Contact</button></p>
+    </div>
+
+  </div>
+</section>
+
+        
+      </div>
+    </section>
+	
+	
+	<!-- photo -->
+    <section id="photo" class="w3-container w3-padding-32" style="background-color: #A8A4B3;">
+      <h2 class="w3-border-bottom w3-border-light-grey w3-padding-16">Photo</h2>
+
+      <div class="w3-grid" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px">
+        <div class="w3-display-container">
+          <div class="w3-display-topleft w3-black w3-padding">日本</div>
+          <img src="img/日本.jpg" style="width:100%" alt="Summer House">
+        </div>
+
+        <div class="w3-display-container">
+          <div class="w3-display-topleft w3-black w3-padding">提報</div>
+          <img src="img/提報.jpg" style="width:100%" alt="Brick House">
+        </div>
+
+        <div class="w3-display-container">
+          <div class="w3-display-topleft w3-black w3-padding">蘭嶼</div>
+          <img src="img/蘭嶼.jpg" style="width:100%" alt="Renovated House">
+        </div>
+
+        <div class="w3-display-container">
+          <div class="w3-display-topleft w3-black w3-padding">唱見</div>
+          <img src="img/唱見.jpg" style="width:100%" alt="Barn House">
+        </div>
+      </div>
+    </section>
+
+    <!-- Music -->
+ <section id="music" class="w3-container w3-padding-32">
+  <h2 class="w3-border-bottom w3-border-light-grey w3-padding-16">Music</h2>
+
+
+  <!-- 嵌入 YouTube 影片 (16:9 響應式比例) -->
+  <div style="position: relative; width: 100%; padding-bottom: 56.25%; margin-top: 20px;">
+    <iframe 
+      style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;"
+      src="https://www.youtube.com/embed/ajjN7eAnyZE?si=_ezSeLabEvboRNu8" 
+      title="YouTube video player" 
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+      referrerpolicy="strict-origin-when-cross-origin"
+      allowfullscreen>
+    </iframe>
+  </div>
+</section>
+
+<!-- 嵌入互動式 Google 地圖 (取代原本的 map.jpg) -->
+<div class="w3-container" style="padding: 0;" >
+  <iframe 
+    src="https://maps.google.com/maps?q=南臺科技大學&t=&z=15&ie=UTF8&iwloc=&output=embed" 
+    width="100%" 
+    height="400" 
+    style="border: 0; display: block;" 
+    allowfullscreen="" 
+    loading="lazy">
+  </iframe>
+</div>
+
+<footer class="w3-center w3-black w3-container w3-padding-24" >
+  <p>&copy; 2026 鋁與鎵股份有限公司. All Rights Reserved.</p>
+</footer>
+
+  </body>
+</html>
